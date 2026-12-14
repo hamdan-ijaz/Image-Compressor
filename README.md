@@ -32,5 +32,14 @@ Compressed `.webp` images are much smaller than typical `.jpg`/`.png` files at s
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/)
-- [sharp](https://www.npmjs.com/package/sharp) (installed automatically via `npm install`)
+- [Node.js](https://nodejs.org/) (v18 or newer recommended)
+
+## Packages Used
+
+| Package | Type | Purpose |
+|---|---|---|
+| [`sharp`](https://www.npmjs.com/package/sharp) | npm dependency | Image resizing and `.webp` conversion/compression |
+| `fs` | Node.js built-in | Reading the `images` folder and creating the `output` folder |
+| `path` | Node.js built-in | Building file paths and extracting file names/extensions |
+
+`fs` and `path` come built into Node.js, so only `sharp` needs to be installed — running `npm install` handles that automatically using the `package.json` in this repo.
