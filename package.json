@@ -1,0 +1,12 @@
+{
+  "name": "image-compressor",
+  "version": "1.0.0",
+  "description": "Image compressor using Sharp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}
